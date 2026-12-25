@@ -1,0 +1,9 @@
+[2026-12-25 18:09:44] ERROR: FetchError: request to https://api.telegram.org/bot9009237723:[REDACTED]/getMe failed, reason: Client network socket disconnected before secure TLS connection was established
+    at ClientRequest.<anonymous> (C:\Users\user\Desktop\JS runner\node_modules\node-fetch\lib\index.js:1501:11)
+    at ClientRequest.emit (node:events:514:28)
+    at emitErrorEvent (node:_http_client:114:11)
+    at TLSSocket.socketErrorListener (node:_http_client:766:5)
+    at TLSSocket.emit (node:events:514:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
