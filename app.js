@@ -43,7 +43,6 @@ async function startBot() {
       });
     });
 
-
     const webhookCallback = bot.webhookCallback(webhookPath);
 
     const server = http.createServer((req, res) => {
